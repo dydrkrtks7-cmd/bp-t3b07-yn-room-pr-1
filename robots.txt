@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hapjeong-club-note.karaoke-gyodae-hub.xyz/sitemap.xml
